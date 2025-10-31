@@ -1,0 +1,4 @@
+# Ignore Playwright E2E tests from React ESLint rules
+e2e/**/*.js
+e2e/**/*.spec.js
+playwright.config.js
