@@ -7,6 +7,12 @@
     "Framelink Figma MCP": {
       "command": "npx",
       "args": ["-y", "figma-developer-mcp", "--figma-api-key=<your-api-key>", "--stdio"]
+    },
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@latest"
+      ]
     }
   }
 }
